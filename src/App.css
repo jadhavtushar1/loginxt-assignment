@@ -1,0 +1,12 @@
+/* Minimal overrides to align with clean dashboard look */
+body {
+  background-color: #f7f9fc;
+}
+
+.mui-card-title {
+  font-weight: 600;
+}
+
+.MuiGrid-container[wrap="nowrap"] {
+  flex-wrap: nowrap;
+}
